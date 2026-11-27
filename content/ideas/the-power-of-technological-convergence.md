@@ -36,4 +36,12 @@ Just as the convergence of scientific research, manufacturing, and telecommunica
   border-radius: 6px;
   object-fit: cover;
 }
+#footnote-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
 </style>
