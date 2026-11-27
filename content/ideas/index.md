@@ -5,6 +5,13 @@ title: Ideas
 Things I'm thinking about. Patterns in markets, technology, and the world.
 
 <div class="idea-grid">
+  <a class="idea-card" href="/ideas/the-power-of-technological-convergence">
+    <div class="idea-card-text">
+      <div class="idea-title">The Power of Technological Convergence</div>
+      <div class="idea-date">November 27, 2026</div>
+    </div>
+    <img class="idea-image" src="/ideas/technological-convergence.jpg" alt="The Power of Technological Convergence" />
+  </a>
   <a class="idea-card" href="/ideas/what-does-it-mean-to-optimize-ai">
     <div class="idea-card-text">
       <div class="idea-title">What Does It Actually Mean to “Optimize AI”</div>
