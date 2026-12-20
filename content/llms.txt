@@ -1,0 +1,37 @@
+# Michael Barone
+
+> Personal site of Michael Barone, an early-stage investor at Everywhere Ventures. Essays (Ideas), a research-to-startups series (Signals), and book recommendations.
+
+- [About](https://www.michaeljbarone.com/about.txt)
+- [FAQs](https://www.michaeljbarone.com/faqs.txt)
+- [Sitemap](https://www.michaeljbarone.com/sitemap.xml)
+
+## Ideas
+
+- [How do you compete with a competitor that’s always 3 months ahead?](https://www.michaeljbarone.com/ideas/a-competitor-always-3-months-ahead) (2026-12-20)
+- [The Power of Technological Convergence](https://www.michaeljbarone.com/ideas/the-power-of-technological-convergence) (2026-11-27)
+- [What Does It Actually Mean to “Optimize AI”](https://www.michaeljbarone.com/ideas/what-does-it-mean-to-optimize-ai) (2026-11-08)
+- [Spectrum and SpaceX's Acquisition](https://www.michaeljbarone.com/ideas/spectrum-and-spacexs-acquisition) (2026-10-16)
+- [Beyond the Token](https://www.michaeljbarone.com/ideas/beyond-the-token) (2026-09-04)
+- [Making Compute Malleable](https://www.michaeljbarone.com/ideas/making-compute-malleable) (2026-07-24)
+- [The Diminishing Returns of Intelligence](https://www.michaeljbarone.com/ideas/the-diminishing-returns-of-intelligence) (2026-07-04)
+- [Compute's Next Geography](https://www.michaeljbarone.com/ideas/compute-in-space) (2026-06-24)
+- [The Internet Wasn't Built for AI](https://www.michaeljbarone.com/ideas/internet-wasnt-built-for-ai) (2026-06-15)
+- [How COTS Changed the Space Economy](https://www.michaeljbarone.com/ideas/spacex-ipo) (2026-06-08)
+- [Robots Are Winning Marathons](https://www.michaeljbarone.com/ideas/robots-are-winning-marathons) (2026-05-27)
+- [Billion Dollar Breakups](https://www.michaeljbarone.com/ideas/billion-dollar-breakups) (2026-05-25)
+
+## Signals and Startups
+
+- [No. 6: Pacing the Frontier](https://www.michaeljbarone.com/signals/pacing-the-frontier) (2026-09-18)
+- [No. 5: The Lunar Economy Is Taking Shape](https://www.michaeljbarone.com/signals/lunar-economy) (2026-09-01)
+- [No. 4: Chinchilla vs Gopher](https://www.michaeljbarone.com/signals/compute-optimal-scaling) (2026-08-19)
+- [No. 3: Continual Learning](https://www.michaeljbarone.com/signals/continual-learning) (2026-08-12)
+- [No. 2: Inside a Robot's Brain](https://www.michaeljbarone.com/signals/robot-brain) (2026-08-03)
+- [No. 1: Agentic Commerce](https://www.michaeljbarone.com/signals/agentic-payments) (2026-07-27)
+
+## Optional
+
+- [Book Recs](https://www.michaeljbarone.com/book-recs)
+- [LinkedIn](https://www.linkedin.com/in/michael-barone-0a5375241/)
+- [Substack](https://michaeljbarone.substack.com/)

@@ -1,0 +1,17 @@
+About Michael Barone
+https://www.michaeljbarone.com
+
+Michael Barone is an early-stage investor at Everywhere Ventures (https://www.everywhere.vc/).
+
+This site is where he shares ideas he is thinking about and books worth reading.
+
+Sections
+- Ideas (https://www.michaeljbarone.com/ideas): essays on patterns in markets, technology, and the world.
+- Signals (https://www.michaeljbarone.com/signals): the Signals and Startups series, connecting research and open source to emerging themes across the startup ecosystem.
+- Book Recs (https://www.michaeljbarone.com/book-recs): books he has read lately and thinks are worth your time.
+
+Elsewhere
+- LinkedIn: https://www.linkedin.com/in/michael-barone-0a5375241/
+- Substack: https://michaeljbarone.substack.com/
+
+More for machines: https://www.michaeljbarone.com/llms.txt

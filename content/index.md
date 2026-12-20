@@ -50,6 +50,13 @@ I'm an early-stage investor at [Everywhere Ventures](https://www.everywhere.vc/)
 ---
 
 <div class="idea-grid home-grid">
+<a class="idea-card" href="/ideas/a-competitor-always-3-months-ahead">
+    <div class="idea-card-text">
+      <div class="idea-title">How do you compete with a competitor that’s always 3 months ahead?</div>
+      <div class="idea-date">December 20, 2026</div>
+    </div>
+    <img class="idea-image" src="/ideas/three-months-ahead.jpg" alt="How do you compete with a competitor that’s always 3 months ahead?" />
+  </a>
 <a class="idea-card" href="/ideas/the-power-of-technological-convergence">
     <div class="idea-card-text">
       <div class="idea-title">The Power of Technological Convergence</div>

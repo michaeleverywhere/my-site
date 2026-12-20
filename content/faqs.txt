@@ -1,0 +1,27 @@
+Frequently Asked Questions
+https://www.michaeljbarone.com
+
+Q: Who is Michael Barone?
+A: An early-stage investor at Everywhere Ventures (https://www.everywhere.vc/).
+
+Q: What is this site?
+A: Michael's personal site, where he shares ideas he is thinking about and books worth reading.
+
+Q: What is the difference between Ideas and Signals?
+A: Ideas (https://www.michaeljbarone.com/ideas) are essays on patterns in markets, technology, and the world. Signals (https://www.michaeljbarone.com/signals) is the Signals and Startups series, which connects research and open source to emerging themes across the startup ecosystem.
+
+Q: What topics does Michael write about?
+A: AI and the AI stack, compute (including compute in space), the space economy, robotics, agentic commerce, and how these shifts affect startups and venture capital.
+
+Q: What is Jelly?
+A: Jelly (https://jelly.buildwitheverywhere.com) is the private market intelligence platform referenced in Michael's writing as a data source.
+
+Q: Where can I find book recommendations?
+A: https://www.michaeljbarone.com/book-recs
+
+Q: How can I contact Michael or follow his writing?
+A: LinkedIn: https://www.linkedin.com/in/michael-barone-0a5375241/
+   Substack: https://michaeljbarone.substack.com/
+
+Q: Is there a full list of pages?
+A: Yes: https://www.michaeljbarone.com/sitemap.xml (all pages) and https://www.michaeljbarone.com/llms.txt (summary for AI tools).
